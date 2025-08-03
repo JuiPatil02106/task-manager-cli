@@ -1,0 +1,20 @@
+[
+    {
+        "description": "get gift for mom",
+        "due_date": "2025-10-02",
+        "completed": false,
+        "priority": "high"
+    },
+    {
+        "description": "trekking",
+        "due_date": "2025-09-22",
+        "completed": true,
+        "priority": "medium"
+    },
+    {
+        "description": "get id card",
+        "due_date": "2025-08-10",
+        "completed": false,
+        "priority": "low"
+    }
+]
